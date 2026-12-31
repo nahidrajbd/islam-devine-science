@@ -3,10 +3,10 @@ import { Youtube, BookOpen, GraduationCap, Share2, School, Linkedin } from "luci
 
 const socialLinks = [
   { name: "YouTube", href: "https://www.youtube.com/@zineddinedadach9113", icon: Youtube },
-  { name: "Goodreads", href: "https://www.goodreads.com/author/show/22056749.Zin_Eddine_Dadach", icon: BookOpen },
+  { name: "Goodreads", href: "https://www.goodreads.com/author/show/19717864.Zin_Eddine_Dadach", icon: BookOpen },
   { name: "ResearchGate", href: "https://www.researchgate.net/profile/Zin-Eddine-Dadach", icon: GraduationCap },
   { name: "LinkedIn", href: "https://www.linkedin.com/in/zin-eddine-dadach-25316437b", icon: Linkedin },
-  { name: "ORCID", href: "https://orcid.org/0000-0002-4318-9750", icon: Share2 },
+  { name: "ORCID", href: "https://orcid.org/0000-0003-0635-2886", icon: Share2 },
   { name: "Google Scholar", href: "https://scholar.google.com/citations?user=k4yGhicAAAAJ&hl=en", icon: School },
 ];
 

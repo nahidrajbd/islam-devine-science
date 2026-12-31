@@ -18,7 +18,6 @@ import socialImg from "@/assets/social_sciences_education.jpg";
 import blogImg from "@/assets/photo_for_blog_articles.jpg";
 import divineLoveImg from "@/assets/divine_love_cover.jpg";
 import { Layout } from "@/components/layout/Layout";
-import SEO from "@/components/SEO";
 import { NavigationCard } from "@/components/home/NavigationCard";
 import { AuthorSection } from "@/components/home/AuthorSection";
 import { FeaturedVideo } from "@/components/home/FeaturedVideo";
@@ -95,11 +94,6 @@ import { HeroVideo } from "@/components/home/HeroVideo";
 const Index = () => {
   return (
     <Layout>
-      <SEO
-        title="Islam & Sciences | Divine Science & The Islamic Golden Age"
-        description="Explore the harmony between Islam and Science. A resource for Tawheed-based knowledge, the scientific heritage of Islamic civilization, and Divine Laws."
-      />
-
       {/* Full Width Video Hero */}
       <HeroVideo />
 

@@ -1,5 +1,4 @@
 import { Layout } from "@/components/layout/Layout";
-import SEO from "@/components/SEO";
 import { PageHeader } from "@/components/shared/PageHeader";
 import { Card, CardContent } from "@/components/ui/card";
 import { BookOpen, Lightbulb, Target, Heart } from "lucide-react";
@@ -7,10 +6,6 @@ import { BookOpen, Lightbulb, Target, Heart } from "lucide-react";
 const About = () => {
   return (
     <Layout>
-      <SEO
-        title="About Islam & Divine Science | Reconnecting Creation with the Creator"
-        description="Discover our vision of the universe as a Visible Book of Signs, bridging faith and science through Divine Science, Quranic reflections, and Islamic scholarship."
-      />
       <PageHeader
         title="About Islam & Divine Science"
         subtitle="Reconnecting Creation with the Creator"
