@@ -36,7 +36,7 @@ const books = [
   },
   {
     title: "Islamic Pedagogy in Modern Times",
-    desc: "A detailed exploration of teaching strategies and educational models based on Islamic values and principles.",
+    desc: "A detailed exploration of teaching strategies and educational models based on Islamic values and principles. The objective is to prepare students to study science based on Tawheed, to prepare them to be Khalifa on Earth.",
     img: pedagogyBookCover,
     page: "https://www.zineddinedadach.com/my-books/islamic-pedagogy-in-modern-times/",
     link: "https://drive.google.com/file/d/121jIwSvTacYOG6vKMUY_sQCbzO3nU9rN/view?usp=drive_link"
