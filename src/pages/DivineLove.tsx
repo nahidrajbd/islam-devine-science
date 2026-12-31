@@ -62,8 +62,8 @@ const DivineLove = () => {
             <div className="flex justify-center">
               <img
                 src={divineLoveImg}
-                alt="AL-WADUD — The Most Loving, My Journey With Divine Love, book cover"
-                className="w-56 md:w-64 rounded-lg shadow-lg border-2 border-primary/20"
+                alt="Divine Love — mosque under the crescent moon, with Quran and lantern"
+                className="w-full max-w-2xl rounded-lg shadow-lg border-2 border-primary/20"
               />
             </div>
 
