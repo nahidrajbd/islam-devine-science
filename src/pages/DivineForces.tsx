@@ -42,26 +42,32 @@ const researchPapers = [
   {
     title: "Laws of Creation and Decay",
     downloadUrl: "https://drive.google.com/file/d/1bVJ1ynsrKB7khQn1apQq17OAOuFf9rLp/view?usp=sharing",
+    summary: "Reflects on cause and effect, creation in pairs, and action and reaction, with reference to the Quran and to Ibn Bajjah.",
   },
   {
     title: "Law of Balance",
     downloadUrl: "https://drive.google.com/file/d/1XYjMjbj_mNzjrwD0q_tofUXURl-3L3iH/view?usp=sharing",
+    summary: "Follows the Quranic idea of balance (Meezan, 55:7) through ecosystems, orbits and atoms, and connects it with the laws of motion and the work of Ibn Sina.",
   },
   {
     title: "CHARITY: THE DIVINE SCIENCE OF ALLAH SWT",
     downloadUrl: "https://drive.google.com/file/d/1UEiH7nbRFEgCHETDhVyyytHQSlOq-hWF/view?usp=sharing",
+    summary: "Journal paper, 2020. Sets out the two divine laws of charity in nature and uses the water cycle as the main example.",
   },
   {
     title: "The Divine Laws of Charity: The Islamic Solution to Consumerism and Its Consequences",
     downloadUrl: "https://drive.google.com/file/d/1If74k3L9bJC6rc8VhaEqFI3wYs8lDxcl/view?usp=sharing",
+    summary: "Journal paper, 2020. Argues that consumerism moves money from the poor to the rich, against the laws of charity, and proposes simpler living based on giving.",
   },
   {
     title: "Divine laws of charity",
     downloadUrl: "https://drive.google.com/file/d/1ZJaat34K7mI7di3kutnkXvr8O868CgW0/view?usp=sharing",
+    summary: "Reads the second law of thermodynamics as the first divine law of charity: what is rich gives to what is poor. The second law is that everything is sent down in a known measure (Quran 15:21).",
   },
   {
     title: "Divine Forces",
     downloadUrl: "https://drive.google.com/file/d/1cen8EkkdnFU0mM5HNY16lQBZhbi2HGLR/view?usp=sharing",
+    summary: "Presents gravity and the Earth’s magnetic field as signs of Allah, seen in the orbits, in rainfall and in the air we breathe.",
   },
 ];
 
@@ -119,7 +125,7 @@ const DivineForces = () => {
                 {researchPapers.map((paper) => (
                   <Card
                     key={paper.title}
-                    className="border-2 border-border/50 hover:border-primary/30 transition-all islamic-shadow group"
+                    className="flex flex-col border-2 border-border/50 hover:border-primary/30 transition-all islamic-shadow group"
                   >
                     <CardHeader className="pb-3">
                       <div className="flex items-start gap-2">
@@ -129,10 +135,11 @@ const DivineForces = () => {
                         </CardTitle>
                       </div>
                     </CardHeader>
-                    <CardContent>
+                    <CardContent className="flex flex-1 flex-col gap-4">
+                      <p className="text-sm text-muted-foreground leading-relaxed">{paper.summary}</p>
                       <Button
                         asChild
-                        className="w-full bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white font-medium shadow-md hover:shadow-lg transition-all"
+                        className="mt-auto w-full bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white font-medium shadow-md hover:shadow-lg transition-all"
                       >
                         <a
                           href={paper.downloadUrl}

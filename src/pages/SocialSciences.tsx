@@ -31,62 +31,77 @@ const researchPapers = [
   {
     title: "THE ETERNAL PATH OF CHARITY",
     downloadUrl: "https://drive.google.com/file/d/1cKvUAaCV0Yzx9vGkxH0eQbPTYLROGrje/view?usp=sharing",
+    summary: "Applies the two divine laws of charity to human life: act only to please Allah, and every good deed is added to an eternal path.",
   },
   {
     title: "Tawhidic Paradigm",
     downloadUrl: "https://drive.google.com/file/d/1wfMEnrzXPkCBrlRX36_yxgveZdtyF9gl/view?usp=sharing",
+    summary: "The harmony of creation is read as a sign of the Oneness of Allah, and science is linked back to that purpose.",
   },
   {
     title: "Spirituality in Islam",
     downloadUrl: "https://drive.google.com/file/d/1xQAxes4GkZB0H8Ih_tcZbhccAyMPW8GD/view?usp=sharing",
+    summary: "How worship, reflection and the gifts of reason and wisdom bring a person closer to Allah in daily life.",
   },
   {
     title: "LEADERSHIP IN WORPLACES",
     downloadUrl: "https://drive.google.com/file/d/1pXqEjUr9wpRyfSYn3zoZ-fq699NaVBeQ/view?usp=sharing",
+    summary: "Begins with memories of research life in Quebec and Osaka, then describes the Muslim leader as humble, caring, approachable and ready to consult others.",
   },
   {
     title: "ISLAM-BASED EDUCATIONAL MODEL",
     downloadUrl: "https://drive.google.com/file/d/1OgYnHdOUGZ2l4-nSIQ7iQnm-ztK_4ejs/view?usp=sharing",
+    summary: "Presents Allah as the Absolute Teacher and explains how the Quran shaped the Islamic tradition of education.",
   },
   {
     title: "DIVINE FORCES AND LAWS IN MUSLIM SOCIETIES",
     downloadUrl: "https://drive.google.com/file/d/10XHWKZGiV9y-prIFGuPELuoIZWOtpV91/view?usp=sharing",
+    summary: "Applies the laws seen in nature to daily life, for example saving water, even in ablution, and avoiding waste.",
   },
   {
     title: "CONSUMERISM & WARNINGS FROM THE MERCIFUL",
     downloadUrl: "https://drive.google.com/file/d/1UZbfg8IJ8vdkzcnRpBUY5z34Fwzgeabp/view?usp=sharing",
+    summary: "Explains how marketing and credit push people to buy more than they need, and calls for a simpler life based on charity.",
   },
   {
     title: "CHARITY IN WORKPLACES",
     downloadUrl: "https://drive.google.com/file/d/1w_ng4_YgsZZb6fZtekO8XrOn0AaplH-p/view?usp=sharing",
+    summary: "Proposes that when people are placed according to their skills and help those they supervise for the sake of Allah, work flows better and becomes a good deed.",
   },
   {
     title: "The Divine Duties of the Viceroy",
     downloadUrl: "https://drive.google.com/file/d/1bTX7qIixLNiKSqhwj94lhNggGVuHDYC0/view?usp=drive_link",
+    summary: "Describes worship as every action done with excellence, from the five pillars to justice and service to others.",
   },
   {
     title: "Islamic Imperative for Literacy and Digital Skills",
     downloadUrl: "/papers/islamic-imperative-literacy-digital-skills.pdf",
+    summary: "Presents literacy as a divine obligation that now includes information, media and technology. It applies the Quranic duty to verify news (Tabayun) to misinformation, social media and AI.",
   },
   {
     title: "Islamic Pedagogy and Teaching Strategies",
     downloadUrl: "https://drive.google.com/file/d/1Qiv80tV0L9WuqL2z1z67NoDaBTDJLQey/view?usp=drive_link",
+    summary: "Starts from the first command, Read, and draws lessons for teachers from the gradual revelation of the Quran.",
   },
   {
     title: "Leadership With The Shepherd's Mindset",
     downloadUrl: "https://drive.google.com/file/d/14HMkahuaQjlHUBMsXh5VtVU31d8r5DdB/view?usp=drive_link",
+    summary: "Builds leadership on consultation, firm decision and reliance on Allah, joined with strength and trustworthiness.",
   },
   {
     title: "Modern Applications of Prophetic Pedagogy",
     downloadUrl: "https://drive.google.com/file/d/19kBfYuL7XVlCZ5ozSeEFoXTow9Mw63oF/view?usp=drive_link",
+    summary: "Shows how teachers can win students’ hearts, build on their natural gifts and prepare them for work as a form of worship.",
   },
   {
     title: "Quran-Anchored Skills: Shura and Qawlan Layyinan",
     downloadUrl: "https://drive.google.com/file/d/1eUX3TjPLxF83Oj8-eeRSKeNutp4qsWD7/view?usp=sharing",
+    summary: "Teaches collaboration and communication as acts of worship that begin with a purified heart.",
   },
   {
     title: "Quran-Anchored Skills: Tadabbur & Ijtihad",
     downloadUrl: "https://drive.google.com/file/d/1mwR1X3bXY1ZbcqDG5OfewAgGdfjfe0ff/view?usp=drive_link",
+    summary: "Presents critical and creative thinking as a duty of the mind, against blind imitation.",
   },
 ];
 
@@ -167,7 +182,7 @@ const SocialSciences = () => {
                 {researchPapers.map((paper) => (
                   <Card
                     key={paper.title}
-                    className="border-2 border-border/50 hover:border-primary/30 transition-all islamic-shadow group"
+                    className="flex flex-col border-2 border-border/50 hover:border-primary/30 transition-all islamic-shadow group"
                   >
                     <CardHeader className="pb-3">
                       <div className="flex items-start gap-2">
@@ -177,10 +192,11 @@ const SocialSciences = () => {
                         </CardTitle>
                       </div>
                     </CardHeader>
-                    <CardContent>
+                    <CardContent className="flex flex-1 flex-col gap-4">
+                      <p className="text-sm text-muted-foreground leading-relaxed">{paper.summary}</p>
                       <Button
                         asChild
-                        className="w-full bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white font-medium shadow-md hover:shadow-lg transition-all"
+                        className="mt-auto w-full bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white font-medium shadow-md hover:shadow-lg transition-all"
                       >
                         <a
                           href={paper.downloadUrl}

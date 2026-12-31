@@ -10,26 +10,32 @@ const researchPapers = [
   {
     title: "THE FOUNDATION OF ISLAM",
     downloadUrl: "https://drive.google.com/file/d/1eWK2eDXl_LBTunekNKJ7x4NfwfMW1k-s/view?usp=sharing",
+    summary: "Nature obeys the laws of charity, while human beings are free to choose. The paper explains how prayer and the other pillars guide that choice.",
   },
   {
     title: "The Creator (SWT)",
     downloadUrl: "https://drive.google.com/file/d/1pTD6-KFC-k82REQ9T7Nc41VCwZk4J-g_/view?usp=sharing",
+    summary: "Begins with Surah Al-Ikhlas and explains that true belief means knowing Allah through His Beautiful Names, not only accepting that He exists.",
   },
   {
     title: "Need for Re-Islamization of Science",
     downloadUrl: "https://drive.google.com/file/d/1f4h6t47RA3XLUlarPzJkqVnM9ZC8Ein5/view?usp=sharing",
+    summary: "Argues that modern science has been separated from spirit and ethics, and calls on Muslims to reconnect them and to renew their scientific work.",
   },
   {
     title: "Islamic Approach to Science",
     downloadUrl: "https://drive.google.com/file/d/1FzddCf9UgFG7wrg7GKf_YNocgP8hedwc/view?usp=sharing",
+    summary: "Shows how the Quran invites reflection, asks for proof and warns against claims made without knowledge.",
   },
   {
     title: "Islam & Science",
     downloadUrl: "https://drive.google.com/file/d/1HakP8Z3uK0EtCB2d0i_yx2-T4ypYXiiz/view?usp=sharing",
+    summary: "Presents religious and worldly knowledge as one, and seeking knowledge as a duty.",
   },
   {
     title: "Muslim Scientists of the Golden Age",
     downloadUrl: "https://drive.google.com/file/d/1wUI90fl4-cdy_0KK8XlDLXTMwsHAhusr/view?usp=drive_link",
+    summary: "Introduces scholars of the 8th to 14th centuries, among them Ibn al-Haytham, Al-Khwarizmi and Ibn Sina, and their part in building modern science.",
   },
 ];
 
@@ -134,7 +140,7 @@ const IslamScience = () => {
                 {researchPapers.map((paper) => (
                   <Card
                     key={paper.title}
-                    className="border-2 border-border/50 hover:border-primary/30 transition-all islamic-shadow group"
+                    className="flex flex-col border-2 border-border/50 hover:border-primary/30 transition-all islamic-shadow group"
                   >
                     <CardHeader className="pb-3">
                       <div className="flex items-start gap-2">
@@ -144,10 +150,11 @@ const IslamScience = () => {
                         </CardTitle>
                       </div>
                     </CardHeader>
-                    <CardContent>
+                    <CardContent className="flex flex-1 flex-col gap-4">
+                      <p className="text-sm text-muted-foreground leading-relaxed">{paper.summary}</p>
                       <Button
                         asChild
-                        className="w-full bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white font-medium shadow-md hover:shadow-lg transition-all"
+                        className="mt-auto w-full bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white font-medium shadow-md hover:shadow-lg transition-all"
                       >
                         <a
                           href={paper.downloadUrl}

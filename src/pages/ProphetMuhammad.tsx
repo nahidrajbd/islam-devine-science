@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 interface ResearchPaper {
   title: string;
   downloadUrl: string;
+  summary: string;
 }
 
 interface ResearchCategory {
@@ -23,22 +24,27 @@ const researchCategories: ResearchCategory[] = [
       {
         title: "The Prophet of Excellence",
         downloadUrl: "https://drive.google.com/file/d/1DlPJomloGNRgJODmLu0vEGPcgaopfssO/view?usp=drive_link",
+        summary: "Explains Ihsan, doing everything beautifully and for the sake of Allah, through the character and conduct of the Prophet (SAW).",
       },
       {
         title: "Our Beloved Teacher",
         downloadUrl: "https://drive.google.com/file/d/1azvP5abbsPOtGlP09Tkwsh2P-8MWOH2S/view?usp=drive_link",
+        summary: "Begins with Allah as the source of all knowledge and the story of Musa (as) and Al-Khidr, which teaches humility and good manners to the student.",
       },
       {
         title: "Healthy Habits of the Prophet",
         downloadUrl: "https://drive.google.com/file/d/1et4f71cGpr3IGU-qf5IrdivfRCxhswLB/view?usp=drive_link",
+        summary: "Practical habits for body, mind and soul, beginning with rising early and eating in moderation.",
       },
       {
         title: "Teaching Methods of the Prophet",
         downloadUrl: "https://drive.google.com/file/d/149KHC5HaswJek2ZyLr3kXwpQzqUMLUly/view?usp=drive_link",
+        summary: "Journal paper, 2020. Tests the Prophet’s use of analogy and active learning in an engineering course. Thirty-eight students (69%) performed above the department average, and motivation to learn rose for twenty-two (40%).",
       },
       {
         title: "Medicine of the Prophet",
         downloadUrl: "https://drive.google.com/file/d/1I5N_9ZuERkq4XmshZcnmu0NHcmOkIe2P/view?usp=drive_link",
+        summary: "Presents Islam’s care for the whole person, joining diet, exercise and prayer with gratitude to Allah.",
       },
     ],
   },
@@ -102,7 +108,7 @@ const ProphetMuhammad = () => {
                       {category.papers.map((paper) => (
                         <Card
                           key={paper.title}
-                          className="border-2 border-border/50 hover:border-primary/30 transition-all islamic-shadow group"
+                          className="flex flex-col border-2 border-border/50 hover:border-primary/30 transition-all islamic-shadow group"
                         >
                           <CardHeader className="pb-3">
                             <div className="flex items-start gap-2">
@@ -112,10 +118,11 @@ const ProphetMuhammad = () => {
                               </CardTitle>
                             </div>
                           </CardHeader>
-                          <CardContent>
+                          <CardContent className="flex flex-1 flex-col gap-4">
+                            <p className="text-sm text-muted-foreground leading-relaxed">{paper.summary}</p>
                             <Button
                               asChild
-                              className="w-full bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white font-medium shadow-md hover:shadow-lg transition-all"
+                              className="mt-auto w-full bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white font-medium shadow-md hover:shadow-lg transition-all"
                             >
                               <a
                                 href={paper.downloadUrl}

@@ -138,6 +138,16 @@ const About = () => {
                 </blockquote>
               </div>
             </div>
+
+            {/* About the author */}
+            <Card className="border-2 border-primary/20">
+              <CardContent className="p-8 space-y-4">
+                <h3 className="font-heading text-2xl font-bold text-foreground">About the author</h3>
+                <p className="text-lg text-foreground/80 leading-relaxed">
+                  Prof. Zin Eddine Dadach is a retired Professor of Chemical Engineering, born in Béni Saf, Algeria. He studied and worked in Algeria, the United States, Canada, Japan and the United Arab Emirates. His writing reads the universe and the Quran as two open books from one Creator, and joins science, ethics and worship around reason (Al-Eaql), natural goodness (Al-Fitrah) and the Oneness of Allah (Tawheed).
+                </p>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>

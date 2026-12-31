@@ -105,34 +105,42 @@ const researchPapers = [
   {
     title: "Islam & Botany",
     downloadUrl: "https://drive.google.com/file/d/1jhZ4m22m9lOdLA66F54mwlsd9nQN45q-/view?usp=sharing",
+    summary: "Begins with the oath by the fig and the olive (95:1-3) and discusses both fruits in the light of modern nutrition.",
   },
   {
     title: "Islam & Chemistry",
     downloadUrl: "https://drive.google.com/file/d/1MnFq5w7XiH9HfcvfWe_9hhNcgBziAUM2/view?usp=sharing",
+    summary: "Reflects on the verse about iron being sent down (57:25), beside what astronomy says about how iron forms in stars, and on metalworking in Surah Al-Kahf.",
   },
   {
     title: "Islam & Earth Sciences",
     downloadUrl: "https://drive.google.com/file/d/1qfw3VBsGvLu8bNMHTJ0n9aWylURqMbeH/view?usp=sharing",
+    summary: "Reads verses on the heavens and the Earth beside modern cosmology, including the Big Bang and the expansion of the universe.",
   },
   {
     title: "Mathematics in Islam",
     downloadUrl: "https://drive.google.com/file/d/1tssps9C4-MBWlteEp_3_nJenkfcmeYMZ/view?usp=sharing",
+    summary: "Looks at precise calculation in the movements of the sun and moon, and at numbers in the Quran, including the number nineteen.",
   },
   {
     title: "Islam & Medical Sciences",
     downloadUrl: "https://drive.google.com/file/d/10fVuc6HdBg1KRJDSJzef1JMUw0fUxAB6/view?usp=sharing",
+    summary: "Considers healing as a mercy from Allah and a human responsibility, with verses and hadith on honey and milk.",
   },
   {
     title: "Physical Sciences",
     downloadUrl: "https://drive.google.com/file/d/1XH4zNtA0vgV0N5P8BA1rOI1Y3ZPEx5AR/view?usp=sharing",
+    summary: "Relates Quranic verses on measure, weight and rain to ideas in physics such as work and gravity.",
   },
   {
     title: "Zoology in Islam",
     downloadUrl: "https://drive.google.com/file/d/1lbj18bpBUmNkUfDz5AL3uzVCFVt7DR9a/view?usp=sharing",
+    summary: "Animals are communities like us (6:38). The paper gathers verses and hadith on their benefits and on the duty to treat them kindly.",
   },
   {
     title: "Muslim Scientists of the Golden Age",
     downloadUrl: "https://drive.google.com/file/d/1wUI90fl4-cdy_0KK8XlDLXTMwsHAhusr/view?usp=drive_link",
+    summary: "Introduces scholars of the 8th to 14th centuries, among them Ibn al-Haytham, Al-Khwarizmi and Ibn Sina, and their part in building modern science.",
   },
 ];
 
@@ -223,7 +231,7 @@ const Sciences = () => {
                 {researchPapers.map((paper) => (
                   <Card
                     key={paper.title}
-                    className="border-2 border-border/50 hover:border-primary/30 transition-all islamic-shadow group"
+                    className="flex flex-col border-2 border-border/50 hover:border-primary/30 transition-all islamic-shadow group"
                   >
                     <CardHeader className="pb-3">
                       <div className="flex items-start gap-2">
@@ -233,10 +241,11 @@ const Sciences = () => {
                         </CardTitle>
                       </div>
                     </CardHeader>
-                    <CardContent>
+                    <CardContent className="flex flex-1 flex-col gap-4">
+                      <p className="text-sm text-muted-foreground leading-relaxed">{paper.summary}</p>
                       <Button
                         asChild
-                        className="w-full bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white font-medium shadow-md hover:shadow-lg transition-all"
+                        className="mt-auto w-full bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white font-medium shadow-md hover:shadow-lg transition-all"
                       >
                         <a
                           href={paper.downloadUrl}

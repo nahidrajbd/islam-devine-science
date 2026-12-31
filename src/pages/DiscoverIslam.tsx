@@ -7,39 +7,48 @@ import { Button } from "@/components/ui/button";
 const researchPapers = [
   {
     title: "THE CREATOR (SWT)",
-    downloadUrl: "https://drive.google.com/file/d/1GPHzdDk7bK8Xkvisk8twVXQ75a8CFzVa/view"
+    downloadUrl: "https://drive.google.com/file/d/1GPHzdDk7bK8Xkvisk8twVXQ75a8CFzVa/view",
+    summary: "Why knowing the Ninety-Nine Beautiful Names of Allah matters for faith and worship, with short explanations of selected Names.",
   },
   {
     title: "The Light “Al-Noor” (SWT)",
-    downloadUrl: "https://drive.google.com/file/d/16wzmJKdCjUgvQvO48n6mqTfdSI4uuoFe/view"
+    downloadUrl: "https://drive.google.com/file/d/16wzmJKdCjUgvQvO48n6mqTfdSI4uuoFe/view",
+    summary: "Reflects on physical and spiritual light through the Names Al-Noor, Al-Hadi, Al-Hakeem and Al-Aleem, and what they teach about education.",
   },
   {
     title: "Tawhidic Paradigm",
-    downloadUrl: "https://drive.google.com/file/d/1k0W3w7nvBPe6u4zDApuwrYHphkcOHphv/view"
+    downloadUrl: "https://drive.google.com/file/d/1k0W3w7nvBPe6u4zDApuwrYHphkcOHphv/view",
+    summary: "The harmony of creation is read as a sign of the Oneness of Allah, and science is linked back to that purpose.",
   },
   {
     title: "Spirituality in Islam",
-    downloadUrl: "https://drive.google.com/file/d/1KWxkWnPMoT5jgeEg7maPIGQMOh4HbuH0/view"
+    downloadUrl: "https://drive.google.com/file/d/1KWxkWnPMoT5jgeEg7maPIGQMOh4HbuH0/view",
+    summary: "How worship, reflection and the gifts of reason and wisdom bring a person closer to Allah in daily life.",
   },
   {
     title: "ISLAM: THE TRUE LOVE",
-    downloadUrl: "https://drive.google.com/file/d/17yZXv4IdaEC6BpGZTlzlbsAKq8Em_zjo/view"
+    downloadUrl: "https://drive.google.com/file/d/17yZXv4IdaEC6BpGZTlzlbsAKq8Em_zjo/view",
+    summary: "Finds the love and mercy of Allah in His Names, and explains why only the love of Allah brings rest to the soul.",
   },
   {
     title: "INTELLIGENCE IN ISLAM",
-    downloadUrl: "https://drive.google.com/file/d/1uPIx7uVhIK1mNCZIrfmh071HLYhH4797/view"
+    downloadUrl: "https://drive.google.com/file/d/1uPIx7uVhIK1mNCZIrfmh071HLYhH4797/view",
+    summary: "Considers the mind (Al-Aql), wisdom and the soul, and what sets human beings apart.",
   },
   {
     title: "CREATED TO BE MUSLIM",
-    downloadUrl: "https://drive.google.com/file/d/1-vr8Qb8yEMEBxCyK5KWB482_pr6JPFev/view"
+    downloadUrl: "https://drive.google.com/file/d/1-vr8Qb8yEMEBxCyK5KWB482_pr6JPFev/view",
+    summary: "Explains the natural disposition (fitrah) and the covenant in Quran 7:172, and presents Islam as the one message brought by all the prophets.",
   },
   {
     title: "CHARITY AS TAUGHT BY QURAN AND PROPHET MUHAMMAD (PBUH)",
-    downloadUrl: "https://drive.google.com/file/d/14-srSQjAZlWKMdqag3ZQ1CAaMl__EZEJ/view"
+    downloadUrl: "https://drive.google.com/file/d/14-srSQjAZlWKMdqag3ZQ1CAaMl__EZEJ/view",
+    summary: "An introduction to Zakat and Sadaqah: why people are given different means, and how giving purifies the soul.",
   },
   {
     title: "Adam (as) : From Clay to Viceroy",
-    downloadUrl: "https://drive.google.com/file/d/1Ecios1T39LuAoAKvcp7z09gFomGhQQOM/view"
+    downloadUrl: "https://drive.google.com/file/d/1Ecios1T39LuAoAKvcp7z09gFomGhQQOM/view",
+    summary: "Shows how human differences in ability and character allow a society to work together, and how each person shares in the role of viceroy on Earth.",
   }
 ];
 
@@ -136,7 +145,7 @@ const DiscoverIslam = () => {
                 {researchPapers.map((paper) => (
                   <Card
                     key={paper.title}
-                    className="border-2 border-border/50 hover:border-primary/30 transition-all islamic-shadow group"
+                    className="flex flex-col border-2 border-border/50 hover:border-primary/30 transition-all islamic-shadow group"
                   >
                     <CardHeader className="pb-3">
                       <div className="flex items-start gap-2">
@@ -146,10 +155,11 @@ const DiscoverIslam = () => {
                         </CardTitle>
                       </div>
                     </CardHeader>
-                    <CardContent>
+                    <CardContent className="flex flex-1 flex-col gap-4">
+                      <p className="text-sm text-muted-foreground leading-relaxed">{paper.summary}</p>
                       <Button
                         asChild
-                        className="w-full bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white font-medium shadow-md hover:shadow-lg transition-all"
+                        className="mt-auto w-full bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white font-medium shadow-md hover:shadow-lg transition-all"
                       >
                         <a
                           href={paper.downloadUrl}
