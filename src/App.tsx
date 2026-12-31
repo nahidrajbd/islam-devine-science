@@ -12,6 +12,7 @@ import ProphetMuhammad from "./pages/ProphetMuhammad";
 import DivineForces from "./pages/DivineForces";
 import Sciences from "./pages/Sciences";
 import SocialSciences from "./pages/SocialSciences";
+import DivineLove from "./pages/DivineLove";
 import Blog from "./pages/Blog";
 import NotFound from "./pages/NotFound";
 
@@ -33,6 +34,7 @@ const App = () => (
           <Route path="/divine-forces" element={<DivineForces />} />
           <Route path="/sciences" element={<Sciences />} />
           <Route path="/social-sciences" element={<SocialSciences />} />
+          <Route path="/divine-love" element={<DivineLove />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
