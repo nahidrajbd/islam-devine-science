@@ -66,7 +66,7 @@ const researchPapers = [
   },
   {
     title: "Islamic Imperative for Literacy and Digital Skills",
-    downloadUrl: "https://drive.google.com/file/d/1phGalaxsygORG0UdWhjUYiw8PugQ-9Hs/view?usp=drive_link",
+    downloadUrl: "/papers/islamic-imperative-literacy-digital-skills.pdf",
   },
   {
     title: "Islamic Pedagogy and Teaching Strategies",
