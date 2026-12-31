@@ -6,7 +6,8 @@ import {
   Atom,
   GraduationCap,
   FileText,
-  Star
+  Star,
+  Heart
 } from "lucide-react";
 import zinPresentingImg from "@/assets/zin-presenting.jpg";
 import greenDomeImg from "@/assets/green_dome.jpg";
@@ -15,6 +16,7 @@ import scienceCoverImg from "@/assets/islam_science_cover.jpg";
 import cosmosImg from "@/assets/cosmos_nature.jpg";
 import socialImg from "@/assets/social_sciences_education.jpg";
 import blogImg from "@/assets/photo_for_blog_articles.jpg";
+import divineLoveImg from "@/assets/divine_love_cover.jpg";
 import { Layout } from "@/components/layout/Layout";
 import SEO from "@/components/SEO";
 import { NavigationCard } from "@/components/home/NavigationCard";
@@ -70,6 +72,13 @@ const navigationItems = [
     href: "/social-sciences",
     icon: GraduationCap,
     imageUrl: socialImg,
+  },
+  {
+    title: "Divine Love",
+    description: "AL-WADUD — My Journey With Divine Love, in nine chapters by Prof. Zin Eddine Dadach.",
+    href: "/divine-love",
+    icon: Heart,
+    imageUrl: divineLoveImg,
   },
   {
     title: "Blogs & Articles",
